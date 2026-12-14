@@ -37,7 +37,7 @@
         <h1 id="login-heading" class="ot-title">INICIAR SESIÓN</h1>
 
         <section class="card ot-card" aria-labelledby="login-heading">
-          <form id="login-form" novalidate>
+          <form>
             <div class="ot-form-group">
               <label for="email" class="form-label ot-label">Correo electrónico</label>
               <input
@@ -46,14 +46,7 @@
                 name="email"
                 class="form-control ot-input"
                 autocomplete="email"
-                inputmode="email"
-                spellcheck="false"
-                required
-                aria-required="true"
-                aria-invalid="false"
-                aria-describedby="email-error"
               />
-              <div id="email-error" class="ot-invalid-feedback d-none" role="alert"></div>
             </div>
 
             <div class="ot-form-group">
@@ -65,28 +58,18 @@
                   name="password"
                   class="form-control ot-input"
                   autocomplete="current-password"
-                  required
-                  aria-required="true"
-                  aria-invalid="false"
-                  aria-describedby="password-error"
                 />
                 <button
                   type="button"
-                  id="toggle-password"
                   class="btn ot-toggle-btn"
-                  aria-controls="password"
-                  aria-pressed="false"
                   aria-label="Mostrar contraseña"
                 >
                   Mostrar
                 </button>
               </div>
-              <div id="password-error" class="ot-invalid-feedback d-none" role="alert"></div>
             </div>
 
-            <button type="submit" class="btn ot-submit-btn w-100">INICIAR SESIÓN</button>
-
-            <div id="auth-error" class="ot-auth-error d-none" role="alert"></div>
+            <button type="button" class="btn ot-submit-btn w-100">INICIAR SESIÓN</button>
           </form>
 
           <hr class="ot-card-divider" />
@@ -117,7 +100,5 @@
         </nav>
       </div>
     </footer>
-
-    <script src="js/login.js" defer></script>
   </body>
 </html>
