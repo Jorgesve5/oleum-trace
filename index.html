@@ -1,104 +1,87 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Iniciar sesión — Oleum Trace</title>
-    <link rel="stylesheet" href="css/bootstrap.min.css" />
-    <link rel="stylesheet" href="css/login.css" />
-  </head>
-  <body class="ot-login-page">
-    <header class="ot-header">
-      <div class="container ot-container">
-        <nav aria-label="Ruta de navegación">
-          <ol class="breadcrumb ot-breadcrumb">
-            <li class="breadcrumb-item"><a href="#inicio">Inicio</a></li>
-            <li class="breadcrumb-item"><a href="#usuario">Usuario</a></li>
-            <li class="breadcrumb-item active" aria-current="page">Iniciar sesión</li>
-          </ol>
-        </nav>
-      </div>
-    </header>
 
-    <main class="ot-main">
-      <div class="container ot-container d-flex flex-column align-items-center">
-        <div class="ot-brand">
-          <img
-            src="assets/img/oleum-trace-logo.png"
-            alt="Logotipo de Oleum Trace"
-            class="ot-brand__logo"
-            width="70"
-            height="65"
-          />
-          <p class="ot-brand__name">OLEUM</p>
-          <p class="ot-brand__sub">TRACE</p>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Iniciar sesión — Oleum Trace</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/login.css" />
+</head>
+
+<body class="ot-login-page">
+  <header class="ot-header">
+    <div class="container ot-container">
+      <nav aria-label="Ruta de navegación">
+        <ol class="breadcrumb ot-breadcrumb">
+          <li class="breadcrumb-item"><a href="#inicio">Inicio</a></li>
+          <li class="breadcrumb-item"><a href="#usuario">Usuario</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Iniciar sesión</li>
+        </ol>
+      </nav>
+    </div>
+  </header>
+
+  <main class="ot-main">
+    <div class="container ot-container d-flex flex-column align-items-center">
+      <div class="ot-brand">
+        <img src="assets/img/oleum-trace-logo.png" alt="Logotipo de Oleum Trace" class="ot-brand__logo" width="70"
+          height="65" />
+        <p class="ot-brand__name">OLEUM </p>
+        <p class="ot-brand__sub">TRACE</p>
+      </div>
+
+      <h1 id="login-heading" class="ot-title">INICIAR SESIÓN</h1>
+
+      <section class="card ot-card" aria-labelledby="login-heading">
+        <form>
+          <div class="ot-form-group">
+            <label for="email" class="form-label ot-label">Correo electrónico</label>
+            <input type="email" id="email" name="email" class="form-control ot-input" autocomplete="email" />
+          </div>
+
+          <div class="ot-form-group">
+            <label for="password" class="form-label ot-label">Contraseña</label>
+            <div class="ot-password-wrap">
+              <input type="password" id="password" name="password" class="form-control ot-input"
+                autocomplete="current-password" />
+              <button type="button" class="btn ot-toggle-btn" aria-label="Mostrar contraseña">
+                Mostrar
+              </button>
+            </div>
+          </div>
+
+          <button type="button" class="btn ot-submit-btn w-100">INICIAR SESIÓN</button>
+        </form>
+
+        <hr class="ot-card-divider" />
+
+        <div class="ot-helper-block">
+          <p class="ot-helper-text">¿Has olvidado tu contraseña?</p>
+          <a href="#recuperar-contrasena" class="btn btn-outline-secondary ot-outline-btn w-100">
+            Recuperar contraseña
+          </a>
         </div>
 
-        <h1 id="login-heading" class="ot-title">INICIAR SESIÓN</h1>
+        <div class="ot-helper-block">
+          <p class="ot-helper-text">¿No tienes una cuenta?</p>
+          <a href="#registro" class="btn btn-outline-secondary ot-outline-btn w-100">
+            Crear cuenta
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
 
-        <section class="card ot-card" aria-labelledby="login-heading">
-          <form>
-            <div class="ot-form-group">
-              <label for="email" class="form-label ot-label">Correo electrónico</label>
-              <input
-                type="email"
-                id="email"
-                name="email"
-                class="form-control ot-input"
-                autocomplete="email"
-              />
-            </div>
+  <footer class="ot-footer">
+    <div class="container ot-container">
+      <hr class="ot-footer__rule" />
+      <nav class="ot-footer__links" aria-label="Enlaces legales">
+        <a href="#politica-privacidad" class="ot-footer__link">Política de privacidad</a>
+        <a href="#terminos-condiciones" class="ot-footer__link">Términos y condiciones</a>
+      </nav>
+    </div>
+  </footer>
+</body>
 
-            <div class="ot-form-group">
-              <label for="password" class="form-label ot-label">Contraseña</label>
-              <div class="ot-password-wrap">
-                <input
-                  type="password"
-                  id="password"
-                  name="password"
-                  class="form-control ot-input"
-                  autocomplete="current-password"
-                />
-                <button
-                  type="button"
-                  class="btn ot-toggle-btn"
-                  aria-label="Mostrar contraseña"
-                >
-                  Mostrar
-                </button>
-              </div>
-            </div>
-
-            <button type="button" class="btn ot-submit-btn w-100">INICIAR SESIÓN</button>
-          </form>
-
-          <hr class="ot-card-divider" />
-
-          <div class="ot-helper-block">
-            <p class="ot-helper-text">¿Has olvidado tu contraseña?</p>
-            <a href="#recuperar-contrasena" class="btn btn-outline-secondary ot-outline-btn w-100">
-              Recuperar contraseña
-            </a>
-          </div>
-
-          <div class="ot-helper-block">
-            <p class="ot-helper-text">¿No tienes una cuenta?</p>
-            <a href="#registro" class="btn btn-outline-secondary ot-outline-btn w-100">
-              Crear cuenta
-            </a>
-          </div>
-        </section>
-      </div>
-    </main>
-
-    <footer class="ot-footer">
-      <div class="container ot-container">
-        <hr class="ot-footer__rule" />
-        <nav class="ot-footer__links" aria-label="Enlaces legales">
-          <a href="#politica-privacidad" class="ot-footer__link">Política de privacidad</a>
-          <a href="#terminos-condiciones" class="ot-footer__link">Términos y condiciones</a>
-        </nav>
-      </div>
-    </footer>
-  </body>
 </html>
